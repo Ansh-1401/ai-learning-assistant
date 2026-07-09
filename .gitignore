@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments & dependencies
+.venv/
+venv/
+ENV/
+env/
+package/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Environment variables (API Keys)
+.env
+
+# Pytest / IDE Cache
+.pytest_cache/
+.idea/
+.vscode/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local workspace shell wrapper
+powershell.cmd
